@@ -1,6 +1,7 @@
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using Sirenix.OdinInspector;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -11,6 +12,7 @@ public class CardRPS_Cell : MonoBehaviour
    public RectTransform Container;
    public CanvasGroup Group;
    public Image Icon;
+   public TMP_Text Title;
 
    public RectTransform BackFace;
 
@@ -30,6 +32,9 @@ public class CardRPS_Cell : MonoBehaviour
         set  {
             m_ishidden = value;
             BackFace?.gameObject.SetActive(value);
+            Icon.enabled = !value;
+            Title.enabled = !value;
+
             }
         get =>m_ishidden;
     }

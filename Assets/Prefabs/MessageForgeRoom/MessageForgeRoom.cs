@@ -208,7 +208,7 @@ public class MessageForgeRoom : PopUp
         }).SetLoops(-1,LoopType.Restart).SetEase(Ease.Linear).SetLink(this.gameObject).SetId(m_Animator);
 
     }
-    void InitTimer(int seconds = 120)
+    void InitTimer(int seconds = 20)
     {
         m_Slider_Timer.value = 1;
         m_Slider_Timer.DOValue(0, seconds).From(1).SetEase(Ease.Linear).OnUpdate(() =>
