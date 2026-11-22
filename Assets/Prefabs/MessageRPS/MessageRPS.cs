@@ -13,11 +13,14 @@ public class MessageRPS : PopUp
     [SerializeField] List<Stats> m_Rewards;
     [SerializeField] Button m_CloseButton;
     [SerializeField] CanvasGroup m_ContentGroup;
+    [SerializeField] CanvasGroup m_CenterGroup;
+
     [SerializeField] RectTransform CenterDeckRect_player;
     [SerializeField] RectTransform CenterDeckRect_opponet;
 
     [SerializeField] List<CardsData> PlayerCardsData;
     [SerializeField] List<CardsData> OpponentCardsData;
+    [SerializeField] ParticleSystem m_HitEffect;
 
 
     private CardsData m_active_PlayerCard;
@@ -47,7 +50,6 @@ public class MessageRPS : PopUp
 
     async UniTaskVoid StartGame()
 {
-
     var allCards = new List<CardsData>();
     allCards.AddRange(PlayerCardsData);
     allCards.AddRange(OpponentCardsData);
@@ -90,6 +92,7 @@ public class MessageRPS : PopUp
 
         ShowCards(PlayerCardsData, isPlayer: true).Forget();
         ShowCards(OpponentCardsData, isPlayer: false).Forget();
+        m_HitEffect.Play();
 
         await UniTask.Delay(TimeSpan.FromSeconds(1));
 
@@ -528,7 +531,7 @@ public class MessageRPS : PopUp
         });
         ;
         s.Append(m_ContentGroup.DOFade(1, 0.2f).From(0));
-        s.Join(m_ContentGroup.transform.RectTransform().DOPunchScale(new Vector3(0.1f, 0.1f, 0), 0.2f, vibrato: 8).SetEase(Ease.OutElastic));
+        s.Join(m_CenterGroup.transform.RectTransform().DOPunchScale(new Vector3(0.1f, 0.1f, 0), 0.2f, vibrato: 8).SetEase(Ease.OutElastic));
 
 
     }
