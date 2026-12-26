@@ -31,6 +31,8 @@ public class ScriptableAssetsSO : ScriptableObject
     public GameObject MessagePlayerProfile;
     [TabGroup("PopUp")]
     public GameObject MessageRPS;
+    [TabGroup("PopUp")]
+    public GameObject MessageCoinFlip;
     [TabGroup("Prefabs")]
     public RewardUiItem RewardUIItem;
     [TabGroup("Prefabs")]

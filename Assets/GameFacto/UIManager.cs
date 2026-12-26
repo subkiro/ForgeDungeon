@@ -19,6 +19,7 @@ public class UIManager : MonoBehaviour
     [SerializeField] Button m_ChoiceButton;
     [SerializeField] Button m_PlayerProfileButton;
     [SerializeField] Button m_RPSButton;
+    [SerializeField] Button m_FlipButton;
     public Button SettingButton => m_SettingsButtonInGame;
 
 
@@ -39,7 +40,7 @@ public class UIManager : MonoBehaviour
         m_ChoiceButton.onClick.AddListener(DebugChoiceButton);
         m_PlayerProfileButton.onClick.AddListener(DebugPlayerProfile);
         m_RPSButton.onClick.AddListener(ShowRPS);
-
+        m_FlipButton.onClick.AddListener(ShowFLIPCOIN);
     }
 
     private void DebugPlayerProfile()
@@ -80,6 +81,13 @@ public class UIManager : MonoBehaviour
     public void ShowRPS()
     {
         var message = PopUpManager.Instance.ShowSimple<MessageRPS>(GameManager.Instance.AssetScriptableData.MessageRPS, FadeOutSpeed: 0.01f);
+        message.SetData();
+
+
+    }
+    public void ShowFLIPCOIN()
+    {
+        var message = PopUpManager.Instance.ShowSimple<MessageCoinFlip>(GameManager.Instance.AssetScriptableData.MessageCoinFlip, FadeOutSpeed: 0.01f);
         message.SetData();
 
 
