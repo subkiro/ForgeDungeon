@@ -1,4 +1,6 @@
 using System;
+using System.Linq;
+using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using Sirenix.OdinInspector;
 using UnityEngine;
@@ -9,8 +11,6 @@ using Random = UnityEngine.Random;
 public class CoinFlipper : MonoBehaviour
 {
 
-    public Action<FlipState> OnFlipFinished;
-
     [SerializeField] Image m_Deck;
     private FlipState m_flipState = FlipState.AA;
 
@@ -18,12 +18,11 @@ public class CoinFlipper : MonoBehaviour
     public FlipState CoinFlipState => m_flipState;
 
     [Title("Timeline References")]
-    [SerializeField] private PlayableDirector director;
-    [SerializeField] private PlayableAsset m_AA;
-    [SerializeField] private PlayableAsset m_AB;
-    [SerializeField] private PlayableAsset m_BB;
-    [SerializeField] private PlayableAsset m_BA;
-
+    [SerializeField] private FlipDataSO flipData;
+    private FlipCoinData m_ActiveFlipCoin;
+    [SerializeField] private Sprite[] m_frames;
+    private CoinSpriteAnimator m_coinAnimatorScript;
+    private Animator m_coinFliperAnimator;
 
 
     
@@ -49,15 +48,18 @@ public class CoinFlipper : MonoBehaviour
         BB
     }
 
-    
-    public void Flip()
+    public void Initialize()
     {
-        if (!Application.isPlaying || director == null)
-            return;
+        m_ActiveFlipCoin = flipData.FlipCoinDatas.First();
+        m_coinAnimatorScript = this.GetComponentInChildren<CoinSpriteAnimator>();
+        m_coinFliperAnimator = this.GetComponent<Animator>();
+    }
+    public async UniTask<FlipState> Flip()
+    {
+        if (!Application.isPlaying)
+            return m_flipState;
 
-        if (director.state == PlayState.Playing &&
-            director.time < director.duration)
-            return;
+        
 
         bool startsFromA = m_flipState == FlipState.AA
                         || m_flipState == FlipState.BA;
@@ -68,11 +70,11 @@ public class CoinFlipper : MonoBehaviour
             ? (endsOnA ? FlipState.AA : FlipState.AB)
             : (endsOnA ? FlipState.BA : FlipState.BB);
 
-        Debug.Log($"A: {m_weightA} | B: {m_weightB} | " +
-          $"Result: {(endsOnA ? "Dollar" : "Eagle")} | " +
-          $"Timeline: {nextState}");
+        
 
-        PlayFlip(nextState);
+       await PlayFlip(nextState);
+
+       return nextState;
     }
 
     private bool RollSideA()
@@ -88,33 +90,33 @@ public class CoinFlipper : MonoBehaviour
         return Random.value < m_weightA / totalWeight;
     }
 
-    private void PlayFlip(FlipState state)
+    private async UniTask PlayFlip(FlipState state)
     {
-        PlayableAsset asset = state switch
+        m_frames = state switch
         {
-            FlipState.AA => m_AA,
-            FlipState.AB => m_AB,
-            FlipState.BA => m_BA,
-            FlipState.BB => m_BB,
-            _ => m_AA
+            FlipState.AA => m_ActiveFlipCoin.AA,
+            FlipState.AB => m_ActiveFlipCoin.AB,
+            FlipState.BA => m_ActiveFlipCoin.BA,
+            FlipState.BB => m_ActiveFlipCoin.BB,
+            _ => m_ActiveFlipCoin.AA
         };
 
-        if (asset == null)
+        if (m_frames==null ||m_frames.Length == 0)
         {
             Debug.LogWarning($"Missing Timeline for {state}", this);
             return;
         }
 
-        director.Stop();
-        director.playableAsset = asset;
-        director.extrapolationMode = DirectorWrapMode.Hold;
-        director.time = 0;
+        
 
         m_flipState = state;
 
-        director.Play();
+        
         GameManager.Instance.SoundManager.PlayGivenSound("Swoosh", volume: 0.1f);
+        m_coinFliperAnimator.Play("Flip");
+        await m_coinAnimatorScript.PlayAnimationAsync(m_frames, 0.5f, this.GetCancellationTokenOnDestroy());
 
+        FinishFlip();
     }
 
 
@@ -125,10 +127,9 @@ public void FinishFlip()
     {
                     GameManager.Instance.SoundManager.PlayGivenSound("CardSelect", volume: 0.1f);
                     Debug.LogWarning("CoinFlip Finished");
-                    director.transform.DOPunchScale(director.transform.localScale.magnitude*Vector3.one* 0.1f,0.1f);
-                    director.transform.DOShakeRotation(0.1f,Vector3.forward*10f,10);
+                    this.transform.DOPunchScale(this.transform.localScale.magnitude*Vector3.one* 0.1f,0.1f);
+                    this.transform.DOShakeRotation(0.1f,Vector3.forward*10f,10);
                     m_Deck.rectTransform.DOShakePosition(0.1f,Vector3.down*10);
-                    OnFlipFinished?.Invoke( m_flipState);
 
     }
 

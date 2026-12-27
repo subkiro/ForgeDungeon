@@ -20,6 +20,7 @@ public class MessageCoinFlip : PopUp
     [SerializeField] Button m_FlipButton;
 
     private int m_streak = 0;
+    private bool m_flipIsAnimating = false;
     public void SetData()
     {
          StatManager.Instance.Show(true,instant: true,front: true);
@@ -32,10 +33,9 @@ public class MessageCoinFlip : PopUp
         m_CloseButton.onClick.AddListener(() => _ = OnClose());
 
         m_coinFlipper = this.GetComponentInChildren<CoinFlipper>();
+        m_coinFlipper.Initialize();
+        m_FlipButton.onClick.AddListener(OnTapPressed);
 
-        m_FlipButton.onClick.AddListener(Flip);
-
-        m_coinFlipper.OnFlipFinished+=OnFlipFinished;
       
     }
 
@@ -54,16 +54,23 @@ public class MessageCoinFlip : PopUp
 
     }
 
-    private void Flip()
+    void OnTapPressed()
     {
-        m_coinFlipper.Flip();
-
+        if(m_flipIsAnimating) return;
+        Flip().Forget();
+    }
+    private async UniTaskVoid Flip()
+    {
+       m_flipIsAnimating = true;
+       var stateFinished = await m_coinFlipper.Flip();
+       OnFlipFinished(stateFinished);
+       m_flipIsAnimating = false;
     }
 
 
 
 
-UniTask ShowMessage(string message, float waitTime)
+ UniTask ShowMessage(string message, float waitTime)
     {
 
         m_ResultText.text = message;

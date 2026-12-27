@@ -107,7 +107,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 590494115678991672}
-  - component: {fileID: 2194870803114665626}
   m_Layer: 5
   m_Name: ShadowAxis
   m_TagString: Untagged
@@ -124,35 +123,13 @@ Transform:
   m_GameObject: {fileID: 743788703555214525}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.2, y: -0.26, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 7561860775399516605}
   m_Father: {fileID: 645893415662868638}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!95 &2194870803114665626
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 743788703555214525}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &796516077242460101
 GameObject:
   m_ObjectHideFlags: 0
@@ -426,7 +403,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6327774336109373099}
-  - component: {fileID: 2897776586746661035}
   m_Layer: 5
   m_Name: CoinAxis
   m_TagString: Untagged
@@ -442,7 +418,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4062327873563748884}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -450,28 +426,6 @@ Transform:
   - {fileID: 7563803952780399683}
   m_Father: {fileID: 645893415662868638}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!95 &2897776586746661035
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4062327873563748884}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &5598557612617132748
 GameObject:
   m_ObjectHideFlags: 0
@@ -968,7 +922,7 @@ Transform:
   m_GameObject: {fileID: 6191222829326660396}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.011, y: 0.033, z: 0.000013950894}
+  m_LocalPosition: {x: -0, y: -0.27, z: 0.000013950894}
   m_LocalScale: {x: 5.5719447, y: 3.108087, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1191,9 +1145,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 645893415662868638}
-  - component: {fileID: 5049448241269777911}
   - component: {fileID: 8183661233048522110}
-  - component: {fileID: 6787059507012071714}
+  - component: {fileID: 2323273364863868744}
   m_Layer: 5
   m_Name: CoinFlipper
   m_TagString: Untagged
@@ -1210,7 +1163,7 @@ Transform:
   m_GameObject: {fileID: 7296804841750809380}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -398, z: 0}
+  m_LocalPosition: {x: 0, y: -292.2, z: 0}
   m_LocalScale: {x: 70, y: 70, z: 70}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1218,55 +1171,6 @@ Transform:
   - {fileID: 590494115678991672}
   m_Father: {fileID: 3202901883096649558}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!320 &5049448241269777911
-PlayableDirector:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7296804841750809380}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: 3fbaf2716447543549d1b87e16a04100, type: 2}
-  m_InitialState: 0
-  m_WrapMode: 2
-  m_DirectorUpdateMode: 1
-  m_InitialTime: 0
-  m_SceneBindings:
-  - key: {fileID: -8221743276895409940, guid: 3fbaf2716447543549d1b87e16a04100, type: 2}
-    value: {fileID: 1545861156980465583}
-  - key: {fileID: 5879212167963769146, guid: 3fbaf2716447543549d1b87e16a04100, type: 2}
-    value: {fileID: 2897776586746661035}
-  - key: {fileID: -5110518482926989411, guid: 3fbaf2716447543549d1b87e16a04100, type: 2}
-    value: {fileID: 2194870803114665626}
-  - key: {fileID: -8221743276895409940, guid: 7ee6c39eeebc74c8a9fef6d1ef2e361a, type: 2}
-    value: {fileID: 1545861156980465583}
-  - key: {fileID: 5879212167963769146, guid: 7ee6c39eeebc74c8a9fef6d1ef2e361a, type: 2}
-    value: {fileID: 2897776586746661035}
-  - key: {fileID: -5110518482926989411, guid: 7ee6c39eeebc74c8a9fef6d1ef2e361a, type: 2}
-    value: {fileID: 2194870803114665626}
-  - key: {fileID: 5879212167963769146, guid: 057eb2f963f22457081f4d809de30820, type: 2}
-    value: {fileID: 2897776586746661035}
-  - key: {fileID: -5110518482926989411, guid: 057eb2f963f22457081f4d809de30820, type: 2}
-    value: {fileID: 2194870803114665626}
-  - key: {fileID: -8221743276895409940, guid: 057eb2f963f22457081f4d809de30820, type: 2}
-    value: {fileID: 1545861156980465583}
-  - key: {fileID: -8221743276895409940, guid: fd7dd063cb4e24bbb9a3a0b972e84b54, type: 2}
-    value: {fileID: 1545861156980465583}
-  - key: {fileID: 5879212167963769146, guid: fd7dd063cb4e24bbb9a3a0b972e84b54, type: 2}
-    value: {fileID: 2897776586746661035}
-  - key: {fileID: -5110518482926989411, guid: fd7dd063cb4e24bbb9a3a0b972e84b54, type: 2}
-    value: {fileID: 2194870803114665626}
-  - key: {fileID: 4633192085618087124, guid: 057eb2f963f22457081f4d809de30820, type: 2}
-    value: {fileID: 6787059507012071714}
-  - key: {fileID: 7103294146692825705, guid: 7ee6c39eeebc74c8a9fef6d1ef2e361a, type: 2}
-    value: {fileID: 6787059507012071714}
-  - key: {fileID: -2855813098311215839, guid: fd7dd063cb4e24bbb9a3a0b972e84b54, type: 2}
-    value: {fileID: 6787059507012071714}
-  - key: {fileID: -2236006828170185132, guid: 3fbaf2716447543549d1b87e16a04100, type: 2}
-    value: {fileID: 6787059507012071714}
-  m_ExposedReferences:
-    m_References: []
 --- !u!114 &8183661233048522110
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1280,43 +1184,32 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   m_Deck: {fileID: 4483902197078323471}
-  director: {fileID: 5049448241269777911}
-  m_AA: {fileID: 11400000, guid: 3fbaf2716447543549d1b87e16a04100, type: 2}
-  m_AB: {fileID: 11400000, guid: 7ee6c39eeebc74c8a9fef6d1ef2e361a, type: 2}
-  m_BB: {fileID: 11400000, guid: 057eb2f963f22457081f4d809de30820, type: 2}
-  m_BA: {fileID: 11400000, guid: fd7dd063cb4e24bbb9a3a0b972e84b54, type: 2}
+  flipData: {fileID: 11400000, guid: 5c96c1bc927ab44e38a65ddb8ddb0c19, type: 2}
+  m_frames: []
   m_weightA: 50
   m_weightB: 50
---- !u!114 &6787059507012071714
-MonoBehaviour:
+--- !u!95 &2323273364863868744
+Animator:
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7296804841750809380}
   m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e52de21a22b6dd44c9cc19f810c65059, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.SignalReceiver
-  m_Events:
-    m_Signals:
-    - {fileID: 11400000, guid: a8b4bf7cc43374c2da544ffbccedc144, type: 2}
-    m_Events:
-    - m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 8183661233048522110}
-          m_TargetAssemblyTypeName: CoinFlipper, Assembly-CSharp
-          m_MethodName: FinishFlip
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: a7cece403de414caea6fdc058dbb12ed, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &7867254449104303351
 GameObject:
   m_ObjectHideFlags: 0
@@ -1689,7 +1582,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2203435263845281798, guid: 79a58f943b66e47e4b429acfeebc8a5d, type: 3}
       propertyPath: m_SortingLayer
-      value: 0
+      value: 32709
       objectReference: {fileID: 0}
     - target: {fileID: 5734394376088890849, guid: 79a58f943b66e47e4b429acfeebc8a5d, type: 3}
       propertyPath: m_Name
@@ -1789,11 +1682,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6014698965492211021, guid: 79a58f943b66e47e4b429acfeebc8a5d, type: 3}
       propertyPath: m_SortingLayer
-      value: 0
+      value: 32709
       objectReference: {fileID: 0}
     - target: {fileID: 7178325684818367420, guid: 79a58f943b66e47e4b429acfeebc8a5d, type: 3}
       propertyPath: m_SortingLayer
-      value: 0
+      value: 32709
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1879,18 +1772,13 @@ PrefabInstance:
       objectReference: {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
     - target: {fileID: 5309673310041734732, guid: 1abb30ac2f88f4b1da726a8c79acd2e2, type: 3}
       propertyPath: m_SortingLayer
-      value: 0
+      value: 32709
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1abb30ac2f88f4b1da726a8c79acd2e2, type: 3}
---- !u!95 &1545861156980465583 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 4969837403010922765, guid: 1abb30ac2f88f4b1da726a8c79acd2e2, type: 3}
-  m_PrefabInstance: {fileID: 5876186243402786466}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7563803952780399683 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4140056963245716193, guid: 1abb30ac2f88f4b1da726a8c79acd2e2, type: 3}
