@@ -101,3 +101,9 @@ MonoBehaviour:
     m_ClipList: []
     m_Clip: {fileID: 8300000, guid: 36e478885e9d84c429c72f317c9913c6, type: 3}
     Tag: 3
+  - ID: PositivePop
+    UseList: 0
+    Vol: 0.5
+    m_ClipList: []
+    m_Clip: {fileID: 8300000, guid: d90576ccd9098084db40455dcecbfac8, type: 3}
+    Tag: 0

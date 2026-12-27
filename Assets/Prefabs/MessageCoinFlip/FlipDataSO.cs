@@ -15,6 +15,7 @@ public class FlipCoinData
     public string CoinName;
     public Sprite CoinUI;
 
+    public Texture2D Sheet;
     public Sprite[] AA;
     public Sprite[] AB;
     public Sprite[] BB;

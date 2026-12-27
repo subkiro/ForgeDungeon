@@ -13,140 +13,10 @@ MonoBehaviour:
   m_Name: New Flip Data SO
   m_EditorClassIdentifier: Assembly-CSharp::FlipDataSO
   FlipCoinDatas:
-  - ID: 0
-    CoinName: Gold
-    CoinUI: {fileID: 21300000, guid: fd2191da5a4ec4143b19746f80183354, type: 3}
-    AA:
-    - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1937422004, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    AB:
-    - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    BB:
-    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    BA:
-    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
-    - {fileID: -1937422004, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
   - ID: 1
     CoinName: Arcane Rune
     CoinUI: {fileID: 21300000, guid: 36876a43264624129abc1d2cd1d6e406, type: 3}
+    Sheet: {fileID: 2800000, guid: 99afa3836b56b4944ac53e8f7163b18d, type: 3}
     AA:
     - {fileID: 2394090551128766697, guid: 99afa3836b56b4944ac53e8f7163b18d, type: 3}
     - {fileID: 154779460, guid: 99afa3836b56b4944ac53e8f7163b18d, type: 3}
@@ -275,9 +145,142 @@ MonoBehaviour:
     - {fileID: -125929870, guid: 99afa3836b56b4944ac53e8f7163b18d, type: 3}
     - {fileID: -1862850748, guid: 99afa3836b56b4944ac53e8f7163b18d, type: 3}
     - {fileID: 474688323, guid: 99afa3836b56b4944ac53e8f7163b18d, type: 3}
+  - ID: 0
+    CoinName: Gold
+    CoinUI: {fileID: 21300000, guid: fd2191da5a4ec4143b19746f80183354, type: 3}
+    Sheet: {fileID: 2800000, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    AA:
+    - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1937422004, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    AB:
+    - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    BB:
+    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    BA:
+    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+    - {fileID: -1937422004, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
   - ID: 2
     CoinName: Bronze Dragon
     CoinUI: {fileID: 21300000, guid: ecf68640090594521bc360702e965602, type: 3}
+    Sheet: {fileID: 2800000, guid: f9fd81cf442be4f79b48ba65eb3f55bd, type: 3}
     AA:
     - {fileID: -8144181317164284015, guid: f9fd81cf442be4f79b48ba65eb3f55bd, type: 3}
     - {fileID: 911360102, guid: f9fd81cf442be4f79b48ba65eb3f55bd, type: 3}
@@ -409,6 +412,7 @@ MonoBehaviour:
   - ID: 3
     CoinName: Emerland Leaf
     CoinUI: {fileID: 21300000, guid: 4ce2a42611f46412f9e51404190b9125, type: 3}
+    Sheet: {fileID: 2800000, guid: 4b3061519440e4ec881cd0679e2a6496, type: 3}
     AA:
     - {fileID: -7071288634742279788, guid: 4b3061519440e4ec881cd0679e2a6496, type: 3}
     - {fileID: 2111987708, guid: 4b3061519440e4ec881cd0679e2a6496, type: 3}
@@ -540,6 +544,7 @@ MonoBehaviour:
   - ID: 5
     CoinName: Ruby Sun
     CoinUI: {fileID: 21300000, guid: 3d92fd0f0e4eb4a2b895a721687a19db, type: 3}
+    Sheet: {fileID: 2800000, guid: ecbdcbc102413454c88709e44dd6fba6, type: 3}
     AA:
     - {fileID: -3982675809422832437, guid: ecbdcbc102413454c88709e44dd6fba6, type: 3}
     - {fileID: -194520545, guid: ecbdcbc102413454c88709e44dd6fba6, type: 3}
@@ -671,6 +676,7 @@ MonoBehaviour:
   - ID: 4
     CoinName: Silver Moon
     CoinUI: {fileID: 21300000, guid: 02e3bd8815ec943dca6b3607cff87085, type: 3}
+    Sheet: {fileID: 2800000, guid: 1c784db329c7f4874acecb4b94d1df4e, type: 3}
     AA:
     - {fileID: 4907387973378955910, guid: 1c784db329c7f4874acecb4b94d1df4e, type: 3}
     - {fileID: 1305038566, guid: 1c784db329c7f4874acecb4b94d1df4e, type: 3}

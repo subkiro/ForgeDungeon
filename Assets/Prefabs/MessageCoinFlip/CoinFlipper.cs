@@ -127,7 +127,6 @@ public class CoinFlipper : MonoBehaviour
 
 public void FinishFlip()
     {
-                    GameManager.Instance.SoundManager.PlayGivenSound("CardSelect", volume: 0.1f);
                     Debug.LogWarning("CoinFlip Finished");
                     this.transform.DOPunchScale(this.transform.localScale.magnitude*Vector3.one* 0.1f,0.1f);
                     this.transform.DOShakeRotation(0.1f,Vector3.forward*10f,10);

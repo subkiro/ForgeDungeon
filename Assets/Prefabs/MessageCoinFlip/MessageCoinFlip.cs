@@ -43,6 +43,8 @@ public class MessageCoinFlip : PopUp
     private void LoadData()
     {
         ReferenceData.DailyCoin.sprite = m_coinFlipper.ActiveFlipData.CoinUI;
+        var renderer = ReferenceData.CoinEffectParticle.GetComponent<ParticleSystemRenderer>();
+        renderer.material.mainTexture = m_coinFlipper.ActiveFlipData.Sheet;
     }
     private void OnFlipFinished(CoinFlipper.FlipState state)
     {
@@ -55,7 +57,10 @@ public class MessageCoinFlip : PopUp
         string streak = m_streak>1?$"<color=orange>\nstreak x{m_streak}":"";
         string message = win? "win"+streak:"missed"; 
         ShowMessage(message,1);
-        if(win) GiveRewards(m_streak);
+        if(win) {
+            GiveRewards(m_streak);
+            ReferenceData.CoinEffectParticle.Emit(m_streak);
+            }
 
     }
 
@@ -171,6 +176,8 @@ public class MessageCoinFlip : PopUp
         public Slider DailySlider;
         [BoxGroup("UI Reference")]
         public TMP_Text DailySliderText;
+
+        public ParticleSystem CoinEffectParticle;
 
     }
 }
