@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4140056963245716193}
   - component: {fileID: 5309673310041734732}
   - component: {fileID: 4969837403010922765}
+  - component: {fileID: 2566594094559553102}
   m_Layer: 0
   m_Name: CoinFlip_360_Atlas_0
   m_TagString: Untagged
@@ -115,3 +116,43 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2566594094559553102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2277233169131528287}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf85212c690724c8bb9984e88fd3fd83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  m_renderer: {fileID: 5309673310041734732}
+  m_frames:
+  - {fileID: 3707847137976183814, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 1590637133, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 747899496, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 1993276875, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 211077752, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 191964951, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: -1689483349, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: -134596998, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 794743118, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 451350195, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 229179265, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 535889150, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: -948831622, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 787108970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 887352523, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: -1058377644, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 835006518, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: -591904201, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 1130293908, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: -1097875703, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: -1419806758, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: -1219307970, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: 1839485789, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: -988735762, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  - {fileID: -1937422004, guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d, type: 3}
+  m_duration: 2
