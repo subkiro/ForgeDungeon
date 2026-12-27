@@ -25,6 +25,11 @@ public class FlipCoinData
 
 public enum FlipCoinID
 {
-    Gold
+    Gold,
+    Arcane,
+    BronzeDragon,
+    EmerlandLeaf,
+    SilverMoon,
+    RubySun
 
 }

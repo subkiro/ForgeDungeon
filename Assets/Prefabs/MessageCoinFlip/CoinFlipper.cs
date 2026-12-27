@@ -20,6 +20,7 @@ public class CoinFlipper : MonoBehaviour
     [Title("Timeline References")]
     [SerializeField] private FlipDataSO flipData;
     private FlipCoinData m_ActiveFlipCoin;
+    public FlipCoinData ActiveFlipData=>m_ActiveFlipCoin;
     [SerializeField] private Sprite[] m_frames;
     private CoinSpriteAnimator m_coinAnimatorScript;
     private Animator m_coinFliperAnimator;
@@ -52,6 +53,7 @@ public class CoinFlipper : MonoBehaviour
     {
         m_ActiveFlipCoin = flipData.FlipCoinDatas.First();
         m_coinAnimatorScript = this.GetComponentInChildren<CoinSpriteAnimator>();
+        m_coinAnimatorScript.Initialize(m_ActiveFlipCoin.AA.First());
         m_coinFliperAnimator = this.GetComponent<Animator>();
     }
     public async UniTask<FlipState> Flip()

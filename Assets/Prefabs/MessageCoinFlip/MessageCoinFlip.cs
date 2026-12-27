@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
+using Sirenix.OdinInspector;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -10,6 +11,7 @@ using Random = UnityEngine.Random;
 
 public class MessageCoinFlip : PopUp
 {
+    public UIReference ReferenceData;
     [SerializeField] List<Stats> m_Rewards;
 
     [SerializeField] Button m_CloseButton;
@@ -29,16 +31,19 @@ public class MessageCoinFlip : PopUp
 
         ShowAnimation();
       
-
         m_CloseButton.onClick.AddListener(() => _ = OnClose());
-
         m_coinFlipper = this.GetComponentInChildren<CoinFlipper>();
         m_coinFlipper.Initialize();
         m_FlipButton.onClick.AddListener(OnTapPressed);
+        LoadData();
 
       
     }
 
+    private void LoadData()
+    {
+        ReferenceData.DailyCoin.sprite = m_coinFlipper.ActiveFlipData.CoinUI;
+    }
     private void OnFlipFinished(CoinFlipper.FlipState state)
     {
         bool win = state == CoinFlipper.FlipState.AA
@@ -91,16 +96,24 @@ public class MessageCoinFlip : PopUp
     void GiveRewards(int streak)
     {
 
+        float pitch = 0;
+        if(streak>0) pitch = (1/(float)streak);
+        GameManager.Instance.SoundManager.PlayGivenSound("CardSelect", volume: 0.1f);
+        GameManager.Instance.SoundManager.PlayGivenSound("PositivePop", volume: 1,pitch: 1+pitch*0.5f);
 
-
-        Reward.Instance.AnimateSpread(RewardType.COIN, Vector2.zero, StatManager.Instance.CoinStatCell.StatIcon.transform, Mathf.Clamp(streak,1,10), () =>
+        Reward.Instance.AnimateSpread(RewardType.COIN, Vector2.zero, ReferenceData.DailyCoin.transform, Mathf.Clamp(streak,1,10), () =>
                 {
 
                     GameManager.Instance.Player.Coins.Value += (int) m_Rewards.FirstOrDefault(x=>x.Stat_Type== StatType.Coin).Stat_Value*streak;
-                });
+                },icon: m_coinFlipper.ActiveFlipData.CoinUI);
     }
 
     #region  Show/Hide Animations
+
+
+
+
+
     private void ShowAnimation()
     {
 
@@ -146,6 +159,20 @@ public class MessageCoinFlip : PopUp
         return s;
     }
     #endregion
+
+    [Serializable]
+    public struct UIReference
+    {
+        [BoxGroup("UI Reference")]
+        public Image DailyCoin;
+        [BoxGroup("UI Reference")]
+        public TMP_Text DailyCoinText;
+        [BoxGroup("UI Reference")]
+        public Slider DailySlider;
+        [BoxGroup("UI Reference")]
+        public TMP_Text DailySliderText;
+
+    }
 }
 
 

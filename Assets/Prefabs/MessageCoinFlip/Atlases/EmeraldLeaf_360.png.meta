@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0b2ecc23ab0ab4bf2834e5e5a0316c8d
+guid: 4b3061519440e4ec881cd0679e2a6496
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3707847137976183814
-    second: CoinFlip_360_Atlas_0
+      213: -7071288634742279788
+    second: EmeraldLeaf_360_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -74,12 +74,12 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 1024
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
-    crunchedCompression: 0
+    crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -115,7 +115,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_0
+      name: EmeraldLeaf_360_0
       rect:
         serializedVersion: 2
         x: 0
@@ -130,14 +130,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 60ce484b35be47330800000000000000
-      internalID: 3707847137976183814
+      spriteID: 491fde5b37cbddd90800000000000000
+      internalID: -7071288634742279788
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_1
+      name: EmeraldLeaf_360_1
       rect:
         serializedVersion: 2
         x: 384
@@ -152,14 +152,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: aff7ce9f0f9f447e68138fbc16fb5ab2
-      internalID: 1590637133
+      spriteID: 2ea53c457a7334763a0791b7eaa66382
+      internalID: 2111987708
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_2
+      name: EmeraldLeaf_360_2
       rect:
         serializedVersion: 2
         x: 768
@@ -174,14 +174,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 97a921dc135ef4fe3aaa4f6631d916c4
-      internalID: 747899496
+      spriteID: 351ed1d78850f4d948b388101b737a73
+      internalID: 1046448378
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_3
+      name: EmeraldLeaf_360_3
       rect:
         serializedVersion: 2
         x: 1152
@@ -196,14 +196,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d28d13a46de3b44ff95761c57deef7fb
-      internalID: 1993276875
+      spriteID: 418eea4ad0d464613a1b13870c646696
+      internalID: 1314672030
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_4
+      name: EmeraldLeaf_360_4
       rect:
         serializedVersion: 2
         x: 1536
@@ -218,14 +218,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f32aedc2c216a4e64886c7983d928576
-      internalID: 211077752
+      spriteID: a3e351c3a4dad42febedc9c90992dcf7
+      internalID: -1999437762
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_5
+      name: EmeraldLeaf_360_5
       rect:
         serializedVersion: 2
         x: 0
@@ -240,14 +240,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9dcec01f0402041f0b0a5225ae35fc8d
-      internalID: 191964951
+      spriteID: d5bfaf49276984b84b4c4247dc6bb747
+      internalID: 1313876210
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_6
+      name: EmeraldLeaf_360_6
       rect:
         serializedVersion: 2
         x: 384
@@ -262,14 +262,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 93f16be2acdae4db8a33119f46715803
-      internalID: -1689483349
+      spriteID: b154187ef3942444cbbad57143aa84d3
+      internalID: 63381528
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_7
+      name: EmeraldLeaf_360_7
       rect:
         serializedVersion: 2
         x: 768
@@ -284,14 +284,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 854ce65c945914b52827f0709885fe93
-      internalID: -134596998
+      spriteID: a2b0a50eee9e648429e0ed40762e14d3
+      internalID: -459489263
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_8
+      name: EmeraldLeaf_360_8
       rect:
         serializedVersion: 2
         x: 1152
@@ -306,14 +306,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6e43723788cda4863850f62f7493fbb6
-      internalID: 794743118
+      spriteID: 7efd5452dd384461f91008c73a4d8a84
+      internalID: 2121949790
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_9
+      name: EmeraldLeaf_360_9
       rect:
         serializedVersion: 2
         x: 1536
@@ -328,14 +328,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a953d0ea2d4904ca684128ebd7029b27
-      internalID: 451350195
+      spriteID: 71e2d7cfa16164e48b893adbb2688ca6
+      internalID: -1460798294
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_10
+      name: EmeraldLeaf_360_10
       rect:
         serializedVersion: 2
         x: 0
@@ -350,14 +350,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 729083df0776148918fa28f97b36cec2
-      internalID: 229179265
+      spriteID: 444c0d06028cc484990f79824e2f7195
+      internalID: -1979109539
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_11
+      name: EmeraldLeaf_360_11
       rect:
         serializedVersion: 2
         x: 384
@@ -372,14 +372,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1a841866cd8554c5b8d004eb0cb92528
-      internalID: 535889150
+      spriteID: 4667fde18f1e3462eac86a4db041c128
+      internalID: 938500129
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_12
+      name: EmeraldLeaf_360_12
       rect:
         serializedVersion: 2
         x: 768
@@ -394,14 +394,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 92db075dbb9274694a4d296a03d7d799
-      internalID: -948831622
+      spriteID: 294903a2c9f5a47eb8b5bb113dfb1320
+      internalID: -759701726
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_13
+      name: EmeraldLeaf_360_13
       rect:
         serializedVersion: 2
         x: 1152
@@ -416,14 +416,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0eb32161beee546b2bd847da3f8837da
-      internalID: 787108970
+      spriteID: 20e8c7580c12f4798beb3245db37d866
+      internalID: -1482237921
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_14
+      name: EmeraldLeaf_360_14
       rect:
         serializedVersion: 2
         x: 1536
@@ -438,14 +438,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 844623dcf42c744fbaa71d18b98fc0c4
-      internalID: 887352523
+      spriteID: 528989966271840deb9f45117a823886
+      internalID: 241633350
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_15
+      name: EmeraldLeaf_360_15
       rect:
         serializedVersion: 2
         x: 0
@@ -460,14 +460,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 87807e040ec704482862d6dc60879d83
-      internalID: -1058377644
+      spriteID: 2c90fedd8b84e4b45a61d946bdaba59f
+      internalID: -430080120
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_16
+      name: EmeraldLeaf_360_16
       rect:
         serializedVersion: 2
         x: 384
@@ -482,14 +482,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 54f57a64183d24a34a55d23f2e93230e
-      internalID: 835006518
+      spriteID: fc44ea488e9264499a3d8d340099345b
+      internalID: 677272334
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_17
+      name: EmeraldLeaf_360_17
       rect:
         serializedVersion: 2
         x: 768
@@ -504,14 +504,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 79cf5fd71e9e5492a9748f2efcf5537e
-      internalID: -591904201
+      spriteID: 4a71378c289a241b5959e8e4ff306f48
+      internalID: -623461968
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_18
+      name: EmeraldLeaf_360_18
       rect:
         serializedVersion: 2
         x: 1152
@@ -526,14 +526,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2452eeee7ecd04518a87970e9e4b232d
-      internalID: 1130293908
+      spriteID: a1ddfb88ee7524723b17d5eff81f3fdd
+      internalID: 722976828
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_19
+      name: EmeraldLeaf_360_19
       rect:
         serializedVersion: 2
         x: 1536
@@ -548,14 +548,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7beb8026a53254501b89d14c57e363ac
-      internalID: -1097875703
+      spriteID: 4158cfdf78aca40b3b31919d109e34fc
+      internalID: 93495941
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_20
+      name: EmeraldLeaf_360_20
       rect:
         serializedVersion: 2
         x: 0
@@ -570,14 +570,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 46c6bd5ff898e4562a6185ee38f993ef
-      internalID: -1419806758
+      spriteID: 199b59482827b42cf9bc0b51d4728a69
+      internalID: 1618962961
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_21
+      name: EmeraldLeaf_360_21
       rect:
         serializedVersion: 2
         x: 384
@@ -592,14 +592,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 47660f06dafd446c0b83826ef77e0865
-      internalID: -1219307970
+      spriteID: b74124413955d413b96d1926831f3992
+      internalID: 849417923
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_22
+      name: EmeraldLeaf_360_22
       rect:
         serializedVersion: 2
         x: 768
@@ -614,14 +614,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c7fcbe2c3ebe84576947832fca15a966
-      internalID: 1839485789
+      spriteID: 28061ed32f7d346a5b5cac203e6a8815
+      internalID: 725992634
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_23
+      name: EmeraldLeaf_360_23
       rect:
         serializedVersion: 2
         x: 1152
@@ -636,14 +636,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 53e8a71ad7c1c4fceafd2b0742885fc6
-      internalID: -988735762
+      spriteID: e073edbe4472141219f12f8d6c42f35c
+      internalID: 1846401113
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: CoinFlip_360_Atlas_24
+      name: EmeraldLeaf_360_24
       rect:
         serializedVersion: 2
         x: 1536
@@ -658,8 +658,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 175a53ece29054b8994be656a5605049
-      internalID: -1937422004
+      spriteID: 4205084c6978d4a4ea37f82c0a09aec3
+      internalID: 2003295172
       vertices: []
       indices: 
       edges: []
@@ -668,7 +668,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 47607e2d9ff4d456bbae0b625db72e09
+    spriteID: d4acea12857384d33ba600abe41fb714
     internalID: 0
     vertices: []
     indices: 
@@ -680,31 +680,31 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":5.0},"gridSpriteSize":{"x":384.0,"y":384.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      CoinFlip_360_Atlas_0: 3707847137976183814
-      CoinFlip_360_Atlas_1: 1590637133
-      CoinFlip_360_Atlas_10: 229179265
-      CoinFlip_360_Atlas_11: 535889150
-      CoinFlip_360_Atlas_12: -948831622
-      CoinFlip_360_Atlas_13: 787108970
-      CoinFlip_360_Atlas_14: 887352523
-      CoinFlip_360_Atlas_15: -1058377644
-      CoinFlip_360_Atlas_16: 835006518
-      CoinFlip_360_Atlas_17: -591904201
-      CoinFlip_360_Atlas_18: 1130293908
-      CoinFlip_360_Atlas_19: -1097875703
-      CoinFlip_360_Atlas_2: 747899496
-      CoinFlip_360_Atlas_20: -1419806758
-      CoinFlip_360_Atlas_21: -1219307970
-      CoinFlip_360_Atlas_22: 1839485789
-      CoinFlip_360_Atlas_23: -988735762
-      CoinFlip_360_Atlas_24: -1937422004
-      CoinFlip_360_Atlas_3: 1993276875
-      CoinFlip_360_Atlas_4: 211077752
-      CoinFlip_360_Atlas_5: 191964951
-      CoinFlip_360_Atlas_6: -1689483349
-      CoinFlip_360_Atlas_7: -134596998
-      CoinFlip_360_Atlas_8: 794743118
-      CoinFlip_360_Atlas_9: 451350195
+      EmeraldLeaf_360_0: -7071288634742279788
+      EmeraldLeaf_360_1: 2111987708
+      EmeraldLeaf_360_10: -1979109539
+      EmeraldLeaf_360_11: 938500129
+      EmeraldLeaf_360_12: -759701726
+      EmeraldLeaf_360_13: -1482237921
+      EmeraldLeaf_360_14: 241633350
+      EmeraldLeaf_360_15: -430080120
+      EmeraldLeaf_360_16: 677272334
+      EmeraldLeaf_360_17: -623461968
+      EmeraldLeaf_360_18: 722976828
+      EmeraldLeaf_360_19: 93495941
+      EmeraldLeaf_360_2: 1046448378
+      EmeraldLeaf_360_20: 1618962961
+      EmeraldLeaf_360_21: 849417923
+      EmeraldLeaf_360_22: 725992634
+      EmeraldLeaf_360_23: 1846401113
+      EmeraldLeaf_360_24: 2003295172
+      EmeraldLeaf_360_3: 1314672030
+      EmeraldLeaf_360_4: -1999437762
+      EmeraldLeaf_360_5: 1313876210
+      EmeraldLeaf_360_6: 63381528
+      EmeraldLeaf_360_7: -459489263
+      EmeraldLeaf_360_8: 2121949790
+      EmeraldLeaf_360_9: -1460798294
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

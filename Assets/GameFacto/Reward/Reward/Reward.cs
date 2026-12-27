@@ -28,7 +28,20 @@ public class Reward : SingletonObj<Reward>
     }
 
     
-    public Sequence  AnimateSpread(RewardType type, Vector3 startPos, Transform endPos, int amount, UnityAction OnComplete, float StartScaleMultiplier = 1, string TweenID = "Reward",  bool previewAnimation = true,float previewInterval = 0.5f, float animDurationMult = 1, float spreadDistance = 3, float IntervalBeforeComplete = 0,Sprite icon = null)
+    public Sequence  AnimateSpread(
+        RewardType type,
+        Vector3 startPos, 
+        Transform endPos, 
+        int amount, 
+        UnityAction OnComplete, 
+        float StartScaleMultiplier = 1, 
+        string TweenID = "Reward",  
+        bool previewAnimation = true,
+        float previewInterval = 0.5f, 
+        float animDurationMult = 1, 
+        float spreadDistance = 3, 
+        float IntervalBeforeComplete = 0,
+        Sprite icon = null)
     {
         //Vector2 CenterPosOfScreen = new Vector2( Screen.width/2, Screen.height/2);
         amount = Mathf.Clamp(amount, 0, maxCount);

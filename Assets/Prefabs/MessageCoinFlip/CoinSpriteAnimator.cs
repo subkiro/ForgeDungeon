@@ -9,23 +9,13 @@ using UnityEngine.UI;
 public class CoinSpriteAnimator : MonoBehaviour
 {
     [SerializeField] private SpriteRenderer m_renderer;
-    [SerializeField] private Sprite[] m_frames;
     public float m_duration;
 
 
-    private Coroutine m_animation;
 
-    public event Action OnAnimationFinished;
-
-   [Button]
-   public void Play()
+public void Initialize(Sprite startIcon)
     {
-       _=  PlayAnimationAsync(
-    m_frames,
-    1.5f,
-    this.GetCancellationTokenOnDestroy());
-
-Debug.Log("Coin flip finished!");
+        m_renderer.sprite = startIcon;
     }
 public async UniTask PlayAnimationAsync(
     Sprite[] frames,
