@@ -593,6 +593,7 @@ Library/
 Temp/bin/Debug/
  Assembly-CSharp-firstpass.dll
  Coffee.UIEffect.dll
+ DamageNumbersPro.dll
  Sirenix.OdinInspector.Modules.UnityMathematics.dll
  UniTask.Addressables.dll
  UniTask.dll
@@ -622,6 +623,7 @@ Temp/obj/Assembly-CSharp/Assembly-CSharp.GeneratedMSBuildEditorConfig.editorconf
 [projectReferences]
 Assembly-CSharp-firstpass.csproj
 Coffee.UIEffect.csproj
+DamageNumbersPro.csproj
 Sirenix.OdinInspector.Modules.UnityMathematics.csproj
 UniTask.Addressables.csproj
 UniTask.csproj

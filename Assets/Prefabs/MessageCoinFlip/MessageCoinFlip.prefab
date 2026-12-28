@@ -1868,6 +1868,7 @@ MonoBehaviour:
     DailySlider: {fileID: 9220683544940240199}
     DailySliderText: {fileID: 307343496814650541}
     CoinEffectParticle: {fileID: 7301599580794892265}
+    numberPrefab_1: {fileID: 5547155583295563716, guid: 1d28601a8d7ad420fa14bd94c3654213, type: 3}
   m_Rewards:
   - Stat_Type: 4
     Stat_Value: 100

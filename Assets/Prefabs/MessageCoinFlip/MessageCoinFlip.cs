@@ -8,7 +8,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using Random = UnityEngine.Random;
-
+using DamageNumbersPro;
 public class MessageCoinFlip : PopUp
 {
     public UIReference ReferenceData;
@@ -60,6 +60,8 @@ public class MessageCoinFlip : PopUp
         if(win) {
             GiveRewards(m_streak);
             ReferenceData.CoinEffectParticle.Emit(m_streak);
+            var number= ReferenceData.numberPrefab_1.SpawnGUI(m_ResultText.rectTransform, Vector2.zero, m_streak );
+
             }
 
     }
@@ -178,6 +180,7 @@ public class MessageCoinFlip : PopUp
         public TMP_Text DailySliderText;
 
         public ParticleSystem CoinEffectParticle;
+        public DamageNumberGUI numberPrefab_1;
 
     }
 }
